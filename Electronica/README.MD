@@ -11,7 +11,7 @@ Gracias a esta tabla, podemos identificar el valor en Omhios, en cuyo caso es de
 <img width="167" height="206" alt="image" src="https://github.com/user-attachments/assets/de2b71fb-8d0b-4d98-a123-b07675d8a816" />
 
 ### ¿Para qué sirve?
-Estos dispositivos electrónicos nos permiten proteger diferentes aparatos de un voltaje agresivo
+Estos dispositivos electrónicos nos permiten proteger diferentes aparatos de un voltaje agresivo para ellos
 ### Aplicaciones de uso
 Se usan en diversos circuitos para proteger ciertos componentes del mismo
 ### Funcionamiento interno
@@ -20,7 +20,9 @@ En su interior se encuentran materiales semiconductores introducidos en un  que 
 ## Resistencias variables
 En este apartado se expondrá el uso, el funcionamiento e información referente a las resistencias variables. 
 ### Práctica
-
+En esta prác  
+tica se midieron los diferentes valores  con dos tipos de reistencas variables
+### Funcionamiento interno
 ### Condensadores
 En este apartado se expondrá el uso, el funcionamiento e información referente a los condensadores.
 ### Práctica
@@ -30,18 +32,23 @@ En este ejercicio apreciamos cómo el condensador guarda batería restante y có
 ### ¿Para qué sirve?
 Para guardar 
 ### Aplicaciones de uso
-Luces interiores de coches
+Luces interiores de coches que se apagan poco a poco
+### Funcionamiento interno
 ## Diodos
 En este apartado se expondrá el uso, el funcionamiento e información referente a los diodos.
 ### Práctica
 **Debemos encontrar el valor de Voltaje óptimo para el funcionamiento correcto de un diodo Led de color naranja en mi caso**
 220 Ω multiplicado por 0.015A, sumado al voltaje del diodo naranja, 2.4. Eso es igual a 5.7V requerido para el funcionamiento óptimo.
-
+### Funcionamiento interno
 ### Transistores
 En este apartado se expondrá el uso, el funcionamiento e información referente a los transistores.
 BC548BG9 E
 ### Práctica
-
+### Funcionamiento interno
+### Relé
+En este apartado se expondrá el uso, el funcionamiento e información referente a los relés.
+### Práctica
+En esta práctica se realizará un circuito con simuladores de Tinkercad en el cual en función de los valores que una fotorresistencia reciba, el sentido de un motor será uno o el contrario.
 ### ¿Para qué sirve?
-
 ### Aplicaciones de uso
+### Funcionamiento interno
