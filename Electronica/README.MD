@@ -20,10 +20,10 @@ En su interior se encuentran materiales semiconductores introducidos en un  que 
 ## Resistencias variables
 En este apartado se expondrá el uso, el funcionamiento e información referente a las resistencias variables. 
 ### Práctica
-En esta prác  
-tica se midieron los diferentes valores  con dos tipos de reistencas variables
+En esta práctica se midieron los diferentes valores en distinto estados con dos tipos de resistencias variables.
+1.LDR, con esta fotoresitencia variable
 ### Funcionamiento interno
-### Condensadores
+## Condensadores
 En este apartado se expondrá el uso, el funcionamiento e información referente a los condensadores.
 ### Práctica
 En este ejercicio apreciamos cómo el condensador guarda batería restante y cómo actúa en función de transformala a energía lumínica y así esto diodos se irán descargando en en un tiempo determinado en función el voltaje requerido por su color.
@@ -40,12 +40,12 @@ En este apartado se expondrá el uso, el funcionamiento e información referente
 **Debemos encontrar el valor de Voltaje óptimo para el funcionamiento correcto de un diodo Led de color naranja en mi caso**
 220 Ω multiplicado por 0.015A, sumado al voltaje del diodo naranja, 2.4. Eso es igual a 5.7V requerido para el funcionamiento óptimo.
 ### Funcionamiento interno
-### Transistores
+## Transistores
 En este apartado se expondrá el uso, el funcionamiento e información referente a los transistores.
 BC548BG9 E
 ### Práctica
 ### Funcionamiento interno
-### Relé
+## Relé
 En este apartado se expondrá el uso, el funcionamiento e información referente a los relés.
 ### Práctica
 En esta práctica se realizará un circuito con simuladores de Tinkercad en el cual en función de los valores que una fotorresistencia reciba, el sentido de un motor será uno o el contrario.
