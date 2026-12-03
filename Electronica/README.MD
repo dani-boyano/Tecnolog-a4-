@@ -24,8 +24,8 @@ En su interior se encuentran materiales semiconductores introducidos en un  que 
 En este apartado se expondrá el uso, el funcionamiento e información referente a las resistencias variables. 
 ### Práctica
 En esta práctica se midieron los diferentes valores en distinto estados con dos tipos de resistencias variables.
-1.LDR, con esta fotorresitencia variable se mide el valor de omnhios que emite tras alterar las condiciones de luz, cercándolo o lejandolo de la ventana
-2.Potenciómetros, con esta resistencia variable,
+1.LDR, con esta fotorresitencia variable se mide el valor de omnhios que emite tras alterar las condiciones de luz, cercándolo o alejándolo de la ventana
+2.Potenciómetros, con esta resistencia variable, medimos la emisión de omnhios al girar la varilla
 ### ¿Para qué sirve?
 Para manejar un voltaje o 
 ### Aplicaciones de uso
