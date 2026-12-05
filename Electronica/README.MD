@@ -4,19 +4,20 @@ En este apartados se relatará el funcionamiento y prácticas de distintos compo
 ## Resistencias fijas
 En este apartado se expondrá el uso, el funcionamiento e información referente a las resistencias fijas.
 ### Práctica
-En esta práctica se trabajará con resistencias fijas y se identificarán sus valores en función a su colorimetría exterior.
+En esta práctica se identificarán los valores en función a su colorimetría exterior.
 En mi caso, me toco al azar un resistencia con los colores, rojo, rojo y marrón.
 Gracias a esta tabla, podemos identificar el valor en Omhios, en cuyo caso es de 220 Ω.
 
 <img width="167" height="206" alt="image" src="https://github.com/user-attachments/assets/de2b71fb-8d0b-4d98-a123-b07675d8a816" />
 
 ### ¿Para qué sirve?
-Estos dispositivos electrónicos nos permiten proteger diferentes aparatos de un voltaje agresivo para ellos
+Estos dispositivos electrónicos nos permiten proteger diferentes aparatos de un voltaje agresivo para ellos, estas no nos permiten modificar manualmente su valor de resistencia, por lo tanto esta resistencia es siempre constante e igual.
 ### Aplicaciones de uso
-Se usan en diversos circuitos para proteger ciertos componentes del mismo
+Se usan en diversos circuitos para proteger ciertos componentes de la corriente innecesaria, evitando el deterioro de los mismos.
 ### Funcionamiento interno
-En su interior se encuentran materiales semiconductores introducidos en un  que ofrecen cierta resistencia, en función de cuál sea el material del cual esté comformado en su interior, ofrecerá más o menos oposición al voltaje.
+En su interior se encuentran materiales semiconductores por los cuales los electrones son obligados a cruzar, perdiendo así parte de energía eléctrica disipándose en forma de calor. En función de cuál sea el material del cual esté comformado su interior, ofrecerá más o menos oposición a la corriente.
 ### Variedades
+De película de carbón, película metálica, de alambre enrollado en cerámica, SMD soldadas directamente sobre las placas, etc
 
 <br>
 
@@ -27,12 +28,18 @@ En esta práctica se midieron los diferentes valores en distinto estados con dos
 1.LDR, con esta fotorresitencia variable se mide el valor de omnhios que emite tras alterar las condiciones de luz, cercándolo o alejándolo de la ventana
 2.Potenciómetros, con esta resistencia variable, medimos la emisión de omnhios al girar la varilla
 ### ¿Para qué sirve?
-Para manejar un voltaje o 
+Estas modifican la cantidad de resistencia ejercida de forma controlada, en función de acciones exteriores, se usan pricipalmente para activar, cortar o regular el suministro de coriente y por tanto el funcionamieto.
 ### Aplicaciones de uso
-Se usa para activar o cortar el suministro de energía y por tanto el funcionamieto
+Se usan en detectores ambientales como los del alumbrado público, para ajustar el volúmen o el brillo de las pantallas, también pueden usarse como reguladores de velocidad en motores eléctricos, etc
 ### Funcionamiento interno
+Todas basan su funcionamiento en modificar la dificultad que encuentran los elctrones, al atravesar la resistencia en cuestión, esto se puede hacer de dos maneras:
+**1.Variación física mecánica del circuito**
+La longitud física de sobre una pista conductora se modifica mediante un cursor móvil, como en  el caso de los potenciómetros.
+**2.Variación física del material**
+Un estímulo externo, modifica la conductividad del material de forma reversible, como en el caso de los LDR o los NTC.
+
 ### Variedades
-LDR, potenciómetro
+LDR, potenciómetros, NTC, PTC, VDR, etc 
 
 <br>
 
@@ -56,6 +63,17 @@ En este apartado se expondrá el uso, el funcionamiento e información referente
 ### Práctica
 **Debemos encontrar el valor de Voltaje óptimo para el funcionamiento correcto de un diodo Led de color naranja en mi caso**
 220 Ω multiplicado por 0.015A, sumado al voltaje del diodo naranja, 2.4. Eso es igual a 5.7V requerido para el funcionamiento óptimo.
+### ¿Para qué sirve?
+### Aplicaciones de uso
+### Funcionamiento interno
+### Variedades
+
+<br>
+
+## LED
+En este apartado se expondrá el uso, el funcionamiento e información referente a los LEDD.
+### Práctica
+En esta práctica se realizará un circuito con simuladores de Tinkercad en el cual en función de los valores que una fotorresistencia reciba, el sentido de un motor será uno o el contrario.
 ### ¿Para qué sirve?
 ### Aplicaciones de uso
 ### Funcionamiento interno
