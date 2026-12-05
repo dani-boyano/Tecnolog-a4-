@@ -25,16 +25,21 @@ De película de carbón, película metálica, de alambre enrollado en cerámica,
 En este apartado se expondrá el uso, el funcionamiento e información referente a las resistencias variables. 
 ### Práctica
 En esta práctica se midieron los diferentes valores en distinto estados con dos tipos de resistencias variables.
-1.LDR, con esta fotorresitencia variable se mide el valor de omnhios que emite tras alterar las condiciones de luz, cercándolo o alejándolo de la ventana
-2.Potenciómetros, con esta resistencia variable, medimos la emisión de omnhios al girar la varilla
+
+1.**LDR**, con esta fotorresitencia variable se mide el valor de omnhios que emite tras alterar las condiciones de luz, cercándolo o alejándolo de la ventana
+
+2.**Potenciómetros**, con esta resistencia variable, medimos la emisión de omnhios al girar la varilla
+
 ### ¿Para qué sirve?
 Estas modifican la cantidad de resistencia ejercida de forma controlada, en función de acciones exteriores, se usan pricipalmente para activar, cortar o regular el suministro de coriente y por tanto el funcionamieto.
 ### Aplicaciones de uso
 Se usan en detectores ambientales como los del alumbrado público, para ajustar el volúmen o el brillo de las pantallas, también pueden usarse como reguladores de velocidad en motores eléctricos, etc
 ### Funcionamiento interno
 Todas basan su funcionamiento en modificar la dificultad que encuentran los elctrones, al atravesar la resistencia en cuestión, esto se puede hacer de dos maneras:
+
 **1.Variación física mecánica del circuito**
 La longitud física de sobre una pista conductora se modifica mediante un cursor móvil, como en  el caso de los potenciómetros.
+
 **2.Variación física del material**
 Un estímulo externo, modifica la conductividad del material de forma reversible, como en el caso de los LDR o los NTC.
 
