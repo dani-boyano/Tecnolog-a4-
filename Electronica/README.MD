@@ -51,15 +51,19 @@ LDR, potenciómetros, NTC, PTC, VDR, etc
 ## Condensadores
 En este apartado se expondrá el uso, el funcionamiento e información referente a los condensadores.
 ### Práctica
-En este ejercicio apreciamos cómo el condensador guarda batería restante y cómo actúa en función de transformala a energía lumínica y así esto diodos se irán descargando en en un tiempo determinado en función el voltaje requerido por su color.
+En este ejercicio apreciamos cómo el condensador guarda energía restante y cómo actúa en función de transformala a energía lumínica, también observamos que como consecuencia estos diodos se irán descargando en un tiempo determinado en función del voltaje requerido por su color.
 6.68s naranja
 8.24s azul
+(4 mediciones en las mismas condiciones, el tiempo mostrado es la media de las cuatro)
 ### ¿Para qué sirve?
-Para guardar 
+Estos almacenan energía eléctrica de manera temporal para liberarla a continuación, también estabilizan los voltajes y permiten bloquear la corriente continua, permitiendo a la alterna circular.
 ### Aplicaciones de uso
-Luces interiores de coches que se apagan poco a poco
+Luces interiores de coches que se apagan de forma degradada, cambios de sonido fluidos en los equipos de música, protección de picos bruscos de corriente en las placas, etc 
 ### Funcionamiento interno
+Están formadas por dos placas metálicas conductoras aisladas por un material aislante entre medias, al aplicar un voltaje, los electrones
+se acumulan en una placa creando así el polo negativo abandonando la otra placa y creando ua tensión entre ambas placas. Debido a que el aislante no permite el paso directo entre los polos, la energía restante queda almacenada el tiempo tarde en cambiar de placa el electrón.
 ### Variedades
+Electrolíticos, cerámicos, de película plástica, variables, etc
 
 <br>
 
@@ -76,7 +80,7 @@ En este apartado se expondrá el uso, el funcionamiento e información referente
 <br>
 
 ## LED
-En este apartado se expondrá el uso, el funcionamiento e información referente a los LEDD.
+En este apartado se expondrá el uso, el funcionamiento e información referente a los LED.
 ### Práctica
 En esta práctica se realizará un circuito con simuladores de Tinkercad en el cual en función de los valores que una fotorresistencia reciba, el sentido de un motor será uno o el contrario.
 ### ¿Para qué sirve?
