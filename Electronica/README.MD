@@ -137,7 +137,7 @@ El diodo está formado por dos materiales semiconductores que forman una unión,
 | **Avalancha** | Funciona mediante la ruptura controlada de la unión semiconductora. |
 | **PIN** | Se utiliza en circuitos de radiofrecuencia y telecomunicaciones. |
 | **Fotodiodo** | Detecta la luz y la transforma en una señal eléctrica. |
-
+https://github.com/dani-boyano/Tecnolog-a4-/blob/main/Electronica/README.MD
 <br>
 
 ## 5. LED
@@ -186,6 +186,9 @@ Está formado por tres capas de material semiconductor y tiene tres terminales, 
 
 ## 7. Relés
 En este apartado se expondrá el uso, el funcionamiento e información referente a los relés.
+| Imagen real | Símbolo eléctrico |
+|----------|----------|
+| <img width="432" height="343" alt="descarga (1)" src="https://github.com/user-attachments/assets/df431502-2e0b-41c3-93ec-7a3858f6ffbe" /> | <img width="300" height="424" alt="images (1)" src="https://github.com/user-attachments/assets/059b4f2d-2f15-4f31-85d5-eff3f363b447" /> |
 <img width="432" height="343" alt="descarga (1)" src="https://github.com/user-attachments/assets/df431502-2e0b-41c3-93ec-7a3858f6ffbe" />
 
 <img width="300" height="424" alt="images (1)" src="https://github.com/user-attachments/assets/059b4f2d-2f15-4f31-85d5-eff3f363b447" />
