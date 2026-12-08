@@ -199,7 +199,11 @@ En este apartado se expondrá el uso, el funcionamiento e información referente
 ### Práctica
 **Detectar la base**; NPN en mi caso, lo he podido comprobar gracias al uso del polímetro, código inscrito en el transistor: BC548BG9 E
 
-<img width="400" height="400" alt="700" src="https://github.com/user-attachments/assets/c0290338-0be0-416f-80dd-70042cfd917c" />
+<p align="center">
+  <img width="340" height="400" alt="700" src="https://github.com/user-attachments/assets/c0290338-0be0-416f-80dd-70042cfd917c" />
+  <br>
+  <sub>Imagen propiedad Alejandro Reyes. Dominio público.</sub>
+</p>
 
 ### ¿Para qué sirve?
 Un transistor es un componente electrónico semiconductor que permite controlar el paso de la corriente eléctrica, es utilizado para amplificar señales eléctricas y actuar como interruptor electrónico.
