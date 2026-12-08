@@ -16,3 +16,5 @@
 <img width="198" height="248" alt="descarga (3)" src="https://github.com/user-attachments/assets/04a1c57d-4dcc-4ea4-b286-e858843d1b80" />
 <img width="312" height="314" alt="descarga (4)" src="https://github.com/user-attachments/assets/51fa33b8-0553-4463-8bfe-8ad9f4bf368f" />
 
+<img width="448" height="362" alt="descarga (5)" src="https://github.com/user-attachments/assets/100b4994-ba39-40fa-b525-5c7eecc71b13" />
+<img width="250" height="198" alt="descarga (6)" src="https://github.com/user-attachments/assets/6b93d23d-8831-42a3-85bd-f10c1954b74e" />
