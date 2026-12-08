@@ -47,7 +47,14 @@ Se usan en diversos circuitos para proteger ciertos componentes de la corriente 
 ### Funcionamiento interno
 En su interior se encuentran materiales semiconductores por los cuales los electrones son obligados a cruzar, perdiendo así parte de energía eléctrica disipándose en forma de calor. En función de cuál sea el material del cual esté comformado su interior, ofrecerá más o menos oposición a la corriente.
 ### Variedades
-De película de carbón, película metálica, de alambre enrollado en cerámica, SMD soldadas directamente sobre las placas, etc
+| Tipo de resistencia | Función |
+|---|---|
+| **De película de carbón** | Utiliza una capa de carbón para limitar el paso de la corriente eléctrica. |
+| **De película metálica** | Ofrece mayor precisión y estabilidad que las de carbón. |
+| **De alambre enrollado en cerámica** | Soporta grandes potencias y temperaturas elevadas. |
+| **SMD** | Son pequeñas resistencias que se sueldan directamente sobre las placas electrónicas. |
+| **De óxido metálico** | Soporta temperaturas elevadas y se utiliza en circuitos de potencia. |
+| **De película gruesa** | Utiliza una capa resistiva gruesa y es habitual en componentes electrónicos. |
 
 <br>
 
@@ -99,7 +106,15 @@ Luces interiores de coches que se apagan de forma degradada, cambios de sonido f
 Están formadas por dos placas metálicas conductoras aisladas por un material aislante entre medias, al aplicar un voltaje, los electrones
 se acumulan en una placa creando así el polo negativo abandonando la otra placa y creando ua tensión entre ambas placas. Debido a que el aislante no permite el paso directo entre los polos, la energía restante queda almacenada el tiempo tarde en cambiar de placa el electrón.
 ### Variedades
-Electrolíticos, cerámicos, de película plástica, variables, etc
+| Tipo de condensador | Función |
+|---|---|
+| **Electrolítico** | Tiene una gran capacidad y se utiliza para almacenar energía y estabilizar la tensión. |
+| **Cerámico** | Se utiliza para filtrar señales eléctricas y eliminar interferencias. |
+| **De película plástica** | Ofrece estabilidad y se utiliza en circuitos de filtrado y temporización. |
+| **Variable** | Permite modificar manualmente su capacidad eléctrica. |
+| **De tántalo** | Tiene una gran capacidad en un tamaño reducido y se utiliza en dispositivos electrónicos. |
+| **De mica** | Ofrece gran estabilidad y precisión en circuitos de alta frecuencia. |
+| **Supercondensador** | Puede almacenar mucha más energía que un condensador convencional. |
 
 <br>
 
