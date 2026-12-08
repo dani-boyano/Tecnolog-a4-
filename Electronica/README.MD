@@ -189,9 +189,6 @@ En este apartado se expondrá el uso, el funcionamiento e información referente
 | Imagen real | Símbolo eléctrico |
 |----------|----------|
 | <img width="432" height="343" alt="descarga (1)" src="https://github.com/user-attachments/assets/df431502-2e0b-41c3-93ec-7a3858f6ffbe" /> | <img width="300" height="424" alt="images (1)" src="https://github.com/user-attachments/assets/059b4f2d-2f15-4f31-85d5-eff3f363b447" /> |
-<img width="432" height="343" alt="descarga (1)" src="https://github.com/user-attachments/assets/df431502-2e0b-41c3-93ec-7a3858f6ffbe" />
-
-<img width="300" height="424" alt="images (1)" src="https://github.com/user-attachments/assets/059b4f2d-2f15-4f31-85d5-eff3f363b447" />
 
 ### Práctica
 En esta práctica se realizará un circuito con simuladores de Tinkercad en el cual en función de los valores que una fotorresistencia reciba, el sentido de un motor será uno o el contrario.
