@@ -140,3 +140,7 @@ En esta práctica se realizará un circuito con simuladores de Tinkercad en el c
 ### Aplicaciones de uso
 ### Funcionamiento interno
 ### Variedades
+<br>
+
+<footer>
+    <p>© 2026 · Daniel Boyano Lomas · GitHub Pages</p>
