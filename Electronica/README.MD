@@ -8,7 +8,11 @@ En esta práctica se identificarán los valores en función a su colorimetría e
 En mi caso, me toco al azar un resistencia con los colores, rojo, rojo y marrón.
 Gracias a esta tabla, podemos identificar el valor en Omhios, en cuyo caso es de 220 Ω.
 
+<p align="center">
 <img width="167" height="206" alt="image" src="https://github.com/user-attachments/assets/de2b71fb-8d0b-4d98-a123-b07675d8a816" />
+</p>
+<sup>Imagen propiedad Antonio Muñoz Pancorbo. Reproducción parcial con fines de cita y análisis educativo. Publicación libro tecnología 4ºESO.</sup>
+
 
 ### ¿Para qué sirve?
 Estos dispositivos electrónicos nos permiten proteger diferentes aparatos de un voltaje agresivo para ellos, estas no nos permiten modificar manualmente su valor de resistencia, por lo tanto esta resistencia es siempre constante e igual.
