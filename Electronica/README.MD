@@ -177,9 +177,18 @@ En esta práctica se realizará un circuito con simuladores de Tinkercad en el c
 ### ¿Para qué sirve?
 Es un dispositivo electromagnético que permite abrir o cerrar un circuito eléctrico, es utilizado para manejar circuitos de mayor potencias con una señal menor pricipalmente.
 ### Aplicaciones de uso
-
+Este dispositivo es ampliamente utilizado en la automoción, controlando luces, intermitentes, el claxon, etc también es utilizado en la domótica o en la industria, puesto que permite controlar el funcionamiento de ciertos dispositivos y máquinas pudiéndose a su vez usarse como dispositivo de protección, permitiendo desconectar la corriente en caso de peligro.
 ### Funcionamiento interno
+Está formado  por una bobina de cobre, un electroimán, unos contactos metálicos y un mecanismo móvil, cuando la corriente eléctrica atraviesa la bobina, se genera un campo electromagnético que atrae una pieza metálica móvil, esto provoca que los contactos cambien de posición, abriendo o cerrando el circuito.
 ### Variedades
+| Tipo de relé | Función |
+|---|---|
+| **Electromecánico** | Utiliza una bobina y contactos mecánicos para abrir o cerrar un circuito. |
+| **De estado sólido** | Utiliza componentes electrónicos en lugar de contactos mecánicos. |
+| **Automotriz** | Se utiliza en vehículos para controlar diferentes sistemas eléctricos. |
+| **Reed** | Utiliza contactos metálicos dentro de una pequeña cápsula que se accionan mediante un campo magnético. |
+| **Temporizador** | Permite conectar o desconectar un circuito después de un tiempo determinado. 
+
 Aquí adjunto un vídeo explicativo:
 
 <p align="center">
