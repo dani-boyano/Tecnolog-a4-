@@ -1,5 +1,5 @@
 # Electrónica básica
-En este apartados se relatará el funcionamiento y prácticas de distintos componentes electrónicos analógicos.
+En este apartado se relatará el funcionamiento y prácticas de distintos componentes electrónicos básicos, así como información referente a ellos.
 
 ## Resistencias fijas
 En este apartado se expondrá el uso, el funcionamiento e información referente a las resistencias fijas.
@@ -44,7 +44,13 @@ La longitud física de sobre una pista conductora se modifica mediante un cursor
 Un estímulo externo, modifica la conductividad del material de forma reversible, como en el caso de los LDR o los NTC.
 
 ### Variedades
-LDR, potenciómetros, NTC, PTC, VDR, etc 
+| Tipo | Función |
+|---|---|
+| **LDR** | Su resistencia disminuye cuando aumenta la cantidad de luz que recibe. |
+| **Potenciómetro** | Permite variar manualmente la resistencia eléctrica para regular la tensión o la intensidad. |
+| **NTC** | Su resistencia disminuye cuando aumenta la temperatura. |
+| **PTC** | Su resistencia aumenta cuando aumenta la temperatura. |
+| **VDR** | Su resistencia disminuye cuando aumenta la tensión eléctrica, protegiendo los circuitos frente a sobretensiones. |
 
 <br>
 
@@ -73,9 +79,20 @@ En este apartado se expondrá el uso, el funcionamiento e información referente
 **Debemos encontrar el valor de Voltaje óptimo para el funcionamiento correcto de un diodo Led de color naranja en mi caso**
 220 Ω multiplicado por 0.015A, sumado al voltaje del diodo naranja, 2.4. Eso es igual a 5.7V requerido para el funcionamiento óptimo.
 ### ¿Para qué sirve?
+Son componentes electrónicos que permiten el paso de la corriente eléctrica en un solo sentido y bloquea su paso en el sentido contrario, se utilizan principalmente para controlar y proteger los circuitos eléctricos.
 ### Aplicaciones de uso
+Estos se pueden usar para transformar la corriente alterna(**CA**) a corriente continua(**CC**), también evitan daño en componentes electrónicos por conexiones inversas a las que deberían, se pueden usar para regular un voltaje determinado o para detectar ciertas señales eléctricas.
 ### Funcionamiento interno
+El diodo está formado por dos materiales semiconductores que forman una unión, pudiendo ser PN o NPN, en función de los materiales y de cómo están dispuestos, el diodo dejará pasar la corriente de una forma u otra.
 ### Variedades
+| Tipo de diodo | Función |
+|---|---|
+| **Rectificador** | Convierte la corriente alterna (CA) en corriente continua (CC). |
+| **Zener** | Mantiene una tensión eléctrica estable. |
+| **Schottky** | Tiene una caída de tensión menor y funciona rápidamente. |
+| **Avalancha** | Funciona mediante la ruptura controlada de la unión semiconductora. |
+| **PIN** | Se utiliza en circuitos de radiofrecuencia y telecomunicaciones. |
+| **Fotodiodo** | Detecta la luz y la transforma en una señal eléctrica. |
 
 <br>
 
