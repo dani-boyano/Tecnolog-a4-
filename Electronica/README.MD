@@ -188,11 +188,20 @@ Está formado por tres capas de material semiconductor y tiene tres terminales, 
 En este apartado se expondrá el uso, el funcionamiento e información referente a los relés.
 <img width="432" height="343" alt="descarga (1)" src="https://github.com/user-attachments/assets/df431502-2e0b-41c3-93ec-7a3858f6ffbe" />
 
+<img width="300" height="424" alt="images (1)" src="https://github.com/user-attachments/assets/059b4f2d-2f15-4f31-85d5-eff3f363b447" />
+
 ### Práctica
 En esta práctica se realizará un circuito con simuladores de Tinkercad en el cual en función de los valores que una fotorresistencia reciba, el sentido de un motor será uno o el contrario.
 
 <img width="998" height="390" alt="Captura de pantalla 2026-12-08 193955" src="https://github.com/user-attachments/assets/d84ef718-6752-4695-9a26-2ddcf2e3ea51" />
 <sup>Imagen propiedad Daniel Boyano Lomas. Licencia estandar proyecto privado Tinkercad. Edición propia en Tinkercad.</sup>
+
+<details>
+  <summary><b>Diagrama de flujo</b></summary>
+
+<img width="880" height="1685" alt="Sin título" src="https://github.com/user-attachments/assets/b3a2693d-5072-4f0f-a0e1-fff0f7527a9e" />
+
+</details>
 
 <details>
   <summary><b>Lista de materiales</b></summary>
