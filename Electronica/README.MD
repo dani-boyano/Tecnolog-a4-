@@ -1,7 +1,20 @@
 # Electrónica básica
-En este apartado se relatará el funcionamiento y prácticas de distintos componentes electrónicos anlógicos básicos, así como información referente a ellos.
+En este apartado se relatará el funcionamiento y prácticas de distintos componentes electrónicos anlógicos básicos, así como información y contenido audio visual referente a ellos.
 
-## Resistencias fijas
+<details>
+  <summary><b>Índice de contenidos</b></summary>
+
+1. [Resistencias fijas](#1-resistencias-fijas)
+2. [Resistencias variables](#2-resistencias-variables)
+3. [Condensadores](#3-condensadores)
+4. [Diodos](#4-diodos)
+5. [LED](#5-led)
+6. [Transistores](#6-transistores)
+7. [Relés](#7-relés)
+
+</details>
+
+## 1. Resistencias fijas
 En este apartado se expondrá el uso, el funcionamiento e información referente a las resistencias fijas.
 ### Práctica
 En esta práctica se identificarán los valores en función a su colorimetría exterior.
@@ -38,7 +51,7 @@ De película de carbón, película metálica, de alambre enrollado en cerámica,
 
 <br>
 
-## Resistencias variables
+## 2. Resistencias variables
 En este apartado se expondrá el uso, el funcionamiento e información referente a las resistencias variables. 
 ### Práctica
 En esta práctica se midieron los diferentes valores en distinto estados con dos tipos de resistencias variables.
@@ -71,7 +84,7 @@ Un estímulo externo, modifica la conductividad del material de forma reversible
 
 <br>
 
-## Condensadores
+## 3.  Condensadores
 En este apartado se expondrá el uso, el funcionamiento e información referente a los condensadores.
 ### Práctica
 En este ejercicio apreciamos cómo el condensador guarda energía restante y cómo actúa en función de transformala a energía lumínica, también observamos que como consecuencia estos diodos se irán descargando en un tiempo determinado en función del voltaje requerido por su color.
@@ -90,7 +103,7 @@ Electrolíticos, cerámicos, de película plástica, variables, etc
 
 <br>
 
-## Diodos
+## 4. Diodos
 En este apartado se expondrá el uso, el funcionamiento e información referente a los diodos.
 ### Práctica
 
@@ -112,7 +125,7 @@ El diodo está formado por dos materiales semiconductores que forman una unión,
 
 <br>
 
-## LED
+## 5. LED
 En este apartado se expondrá el uso, el funcionamiento e información referente a los LED.
 ### Práctica
 **Debemos encontrar el valor de Voltaje óptimo para el funcionamiento correcto de un diodo Led de color naranja en mi caso**
@@ -134,7 +147,7 @@ Está formado por dos materiales semiconductores, uno de tipo P y otro de tipo N
 
 <br>
 
-## Transistores
+## 6. Transistores
 En este apartado se expondrá el uso, el funcionamiento e información referente a los transistores.
 BC548BG9 E
 ### Práctica
@@ -144,18 +157,27 @@ Un transistor es un componente electrónico semiconductor que permite controlar 
 ### Aplicaciones de uso
 Estos se pueden usar para amplificar las señales sonoras, regular el uso de motores eléctricos, amplificar señales de radio y señales en general, etc
 ### Funcionamiento interno
-
+Está formado por tres capas de material semiconductor y tiene tres terminales, en los transistores bipolares, estos se llaman base, colector y emisor, una pequeña corriente que entra por la base permite controlar una corriente mayor entre el colector y el emisor.
 ### Variedades
+| Tipo de transistor | Función |
+|---|---|
+| **NPN** | Permite controlar una corriente mayor mediante una pequeña corriente en la base. |
+| **PNP** | Funciona de forma similar al NPN, pero utiliza polaridades opuestas. |
+| **MOSFET** | Controla la corriente mediante una tensión aplicada a su terminal de puerta. |
+| **IGBT** | Se utiliza para controlar grandes potencias eléctricas. |
+| **Darlington** | Combina dos transistores para conseguir una gran amplificación de corriente. |
 
 <br>
 
-## Relé
+## 7. Relé
 En este apartado se expondrá el uso, el funcionamiento e información referente a los relés.
 ### Práctica
 En esta práctica se realizará un circuito con simuladores de Tinkercad en el cual en función de los valores que una fotorresistencia reciba, el sentido de un motor será uno o el contrario.
 
 ### ¿Para qué sirve?
+Es un dispositivo electromagnético que permite abrir o cerrar un circuito eléctrico, es utilizado para manejar circuitos de mayor potencias con una señal menor pricipalmente.
 ### Aplicaciones de uso
+
 ### Funcionamiento interno
 ### Variedades
 Aquí adjunto un vídeo explicativo:
