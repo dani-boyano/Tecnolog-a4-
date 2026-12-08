@@ -16,6 +16,9 @@ En este apartado se relatará el funcionamiento y prácticas de distintos compon
 
 ## 1. Resistencias fijas
 En este apartado se expondrá el uso, el funcionamiento e información referente a las resistencias fijas.
+| Imagen real | Símbolo eléctrico |
+|----------|----------|
+| <img width="497" height="400" alt="descarga (14)" src="https://github.com/user-attachments/assets/f9d13394-ea8a-4688-8824-f12e95a8c3c5" />| <img width="417" height="339" alt="descarga (15)" src="https://github.com/user-attachments/assets/18c5b2ab-0e26-44c6-9fab-5e103dcadc21" />|
 ### Práctica
 En esta práctica se identificarán los valores en función a su colorimetría exterior.
 En mi caso, me toco al azar un resistencia con los colores, rojo, rojo y marrón.
