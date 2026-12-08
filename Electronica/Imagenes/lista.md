@@ -26,3 +26,11 @@
 <img width="214" height="215" alt="descarga (8)" src="https://github.com/user-attachments/assets/01f66a1a-7ef0-414b-ae42-187f942eb3af" />
 <img width="4096" height="3072" alt="unnamed" src="https://github.com/user-attachments/assets/e97e147e-fa52-49e8-aae8-dbc8b2bababd" />
 
+<img width="478" height="383" alt="descarga (10)" src="https://github.com/user-attachments/assets/39b9596f-60b1-48a6-96e2-0f101c773f21" />
+<img width="498" height="399" alt="descarga (11)" src="https://github.com/user-attachments/assets/2f3a4102-57bc-4db0-80e1-93453ee2f0bc" />
+<img width="498" height="399" alt="descarga (11)" src="https://github.com/user-attachments/assets/01ffd181-4ccd-4e03-a8d3-af4e81bc70a0" />
+<img width="3840" height="1920" alt="Potentiometer_symbol_Europe svg" src="https://github.com/user-attachments/assets/7d1d374e-8346-4567-a9e6-442b326101df" />
+<img width="484" height="299" alt="PTC-Resistor" src="https://github.com/user-attachments/assets/16365947-bd04-4fa1-93b1-ce7a387719dc" />
+<img width="500" height="394" alt="descarga (5)" src="https://github.com/user-attachments/assets/8cd1c907-1891-45ea-8285-568c5f4aea9c" />
+
+
