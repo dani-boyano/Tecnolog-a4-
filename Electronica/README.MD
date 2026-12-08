@@ -46,7 +46,7 @@ Gracias a esta tabla, podemos identificar el valor en Omhios, en cuyo caso es de
 ### ¿Para qué sirve?
 Estos dispositivos electrónicos nos permiten proteger diferentes aparatos de un voltaje agresivo para ellos, estas no nos permiten modificar manualmente su valor de resistencia, por lo tanto esta resistencia es siempre constante e igual.
 ### Aplicaciones de uso
-Se usan en diversos circuitos para proteger ciertos componentes de la corriente innecesaria, evitando el deterioro de los mismos.
+Se usan en diversos circuitos para proteger ciertos componentes de la corriente innecesaria, evitando el deterioro de los mismos. (EJ: lo ponemos en serie a un diodo LED, haciendo de intermediario entre la batería de 9V y él, evitando su detrioro)
 ### Funcionamiento interno
 En su interior se encuentran materiales semiconductores por los cuales los electrones son obligados a cruzar, perdiendo así parte de energía eléctrica disipándose en forma de calor. En función de cuál sea el material del cual esté comformado su interior, ofrecerá más o menos oposición a la corriente.
 ### Variedades
