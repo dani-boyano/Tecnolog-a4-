@@ -20,3 +20,9 @@
 <img width="448" height="362" alt="descarga (5)" src="https://github.com/user-attachments/assets/100b4994-ba39-40fa-b525-5c7eecc71b13" />
 <img width="250" height="198" alt="descarga (6)" src="https://github.com/user-attachments/assets/6b93d23d-8831-42a3-85bd-f10c1954b74e" />
 <img width="498" height="399" alt="descarga (4)" src="https://github.com/user-attachments/assets/114c6bca-acd9-4f18-bb44-a274b4461bfc" />
+
+
+<img width="498" height="399" alt="descarga (7)" src="https://github.com/user-attachments/assets/eda16d6e-133c-4b0a-b27a-18697324142f" />
+<img width="214" height="215" alt="descarga (8)" src="https://github.com/user-attachments/assets/01f66a1a-7ef0-414b-ae42-187f942eb3af" />
+<img width="4096" height="3072" alt="unnamed" src="https://github.com/user-attachments/assets/e97e147e-fa52-49e8-aae8-dbc8b2bababd" />
+
