@@ -82,7 +82,7 @@ Son componentes electrónicos que permiten el paso de la corriente eléctrica en
 ### Aplicaciones de uso
 Estos se pueden usar para transformar la corriente alterna(**CA**) a corriente continua(**CC**), también evitan daño en componentes electrónicos por conexiones inversas a las que deberían, se pueden usar para regular un voltaje determinado o para detectar ciertas señales eléctricas.
 ### Funcionamiento interno
-El diodo está formado por dos materiales semiconductores que forman una unión, pudiendo ser PN o NPN, en función de los materiales y de cómo están dispuestos, el diodo dejará pasar la corriente de una forma u otra.
+El diodo está formado por dos materiales semiconductores que forman una unión, en función de los materiales y de cómo estén dispuestas las conexiones externas, el diodo dejará pasar la corriente de una forma u otra.
 ### Variedades
 | Tipo de diodo | Función |
 |---|---|
@@ -105,7 +105,7 @@ Es un componente electrónico que transforma la energía eléctrica en luz cuand
 ### Aplicaciones de uso
 Estos dispositivos se pueden usar para iluminar, ya sea en bombillas, en lámparas o en tiras, para señalar e indicar, como es el caso de los semáforos o los faros de los coches o también para crear los paneles digitales que vemos todos los días.
 ### Funcionamiento interno
-
+Está formado por dos materiales semiconductores, uno de tipo P y otro de tipo N, que forman una unión PN, cuando la corriente eléctrica circula en sentido directo, los electrones se combinan con los huecos de energía del semiconductor y liberan energía en forma de luz o fotones, el color de la luz depende del material semiconductor utilizado.
 ### Variedades
 | Tipo de LED | Función |
 |---|---|
@@ -121,10 +121,11 @@ Estos dispositivos se pueden usar para iluminar, ya sea en bombillas, en lámpar
 En este apartado se expondrá el uso, el funcionamiento e información referente a los transistores.
 BC548BG9 E
 ### Práctica
-Detectar la base, NPN en mi caso
+Detectar la base, NPN en mi caso, lo he podido comprobar gracias al uso del polímetro
 ### ¿Para qué sirve?
-Amplifica la corriente
+Un transistor es un componente electrónico semiconductor que permite controlar el paso de la corriente eléctrica, es utilizado para amplificar señales eléctricas y actuar como interruptor electrónico.
 ### Aplicaciones de uso
+
 ### Funcionamiento interno
 ### Variedades
 
