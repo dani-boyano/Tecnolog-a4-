@@ -84,7 +84,7 @@ Un estímulo externo, modifica la conductividad del material de forma reversible
 
 <br>
 
-## 3.  Condensadores
+## 3. Condensadores
 En este apartado se expondrá el uso, el funcionamiento e información referente a los condensadores.
 ### Práctica
 En este ejercicio apreciamos cómo el condensador guarda energía restante y cómo actúa en función de transformala a energía lumínica, también observamos que como consecuencia estos diodos se irán descargando en un tiempo determinado en función del voltaje requerido por su color.
@@ -169,7 +169,7 @@ Está formado por tres capas de material semiconductor y tiene tres terminales, 
 
 <br>
 
-## 7. Relé
+## 7. Relés
 En este apartado se expondrá el uso, el funcionamiento e información referente a los relés.
 ### Práctica
 En esta práctica se realizará un circuito con simuladores de Tinkercad en el cual en función de los valores que una fotorresistencia reciba, el sentido de un motor será uno o el contrario.
