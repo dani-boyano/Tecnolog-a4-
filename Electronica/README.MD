@@ -224,6 +224,9 @@ Está formado  por una bobina de cobre, un electroimán, unos contactos metálic
 
 Aquí adjunto un vídeo explicativo:
 
+[![](https://i.ytimg.com/vi/eGU1wZGPmeg/default.jpg)](https://www.youtube.com/watch?v=eGU1wZGPmeg&authuser=0)
+
+<sup>Video propiedad TEC. Licencia estandar Youtube. Publicación Youtube.</sup>
 <p align="center">
 <img width="167" height="206" alt="image" src="https://github.com/user-attachments/assets/de2b71fb-8d0b-4d98-a123-b07675d8a816" />
 </p>
