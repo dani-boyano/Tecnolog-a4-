@@ -120,7 +120,6 @@ se acumulan en una placa creando así el polo negativo abandonando la otra placa
 
 ## 4. Diodos
 En este apartado se expondrá el uso, el funcionamiento e información referente a los diodos.
-### Práctica
 
 ### ¿Para qué sirve?
 Son componentes electrónicos que permiten el paso de la corriente eléctrica en un solo sentido y bloquea su paso en el sentido contrario, se utilizan principalmente para controlar y proteger los circuitos eléctricos.
@@ -137,7 +136,7 @@ El diodo está formado por dos materiales semiconductores que forman una unión,
 | **Avalancha** | Funciona mediante la ruptura controlada de la unión semiconductora. |
 | **PIN** | Se utiliza en circuitos de radiofrecuencia y telecomunicaciones. |
 | **Fotodiodo** | Detecta la luz y la transforma en una señal eléctrica. |
-https://github.com/dani-boyano/Tecnolog-a4-/blob/main/Electronica/README.MD
+
 <br>
 
 ## 5. LED
@@ -164,9 +163,13 @@ Está formado por dos materiales semiconductores, uno de tipo P y otro de tipo N
 
 ## 6. Transistores
 En este apartado se expondrá el uso, el funcionamiento e información referente a los transistores.
-BC548BG9 E
+| Imagen real | Símbolo eléctrico(PN) | Símbolo eléctrico(NPN) |
+|----------|----------|----------|
+| <img width="240" height="193" alt="descarga (2)" src="https://github.com/user-attachments/assets/bda1fd81-83be-4809-999c-acaf513ea2fa" /> | <img width="256" height="256" alt="descarga (2)" src="https://github.com/user-attachments/assets/6cc9d6bf-4814-4724-9169-2241d6f34654" /> |<img width="425" height="425" alt="descarga (3)" src="https://github.com/user-attachments/assets/a734d16f-625c-4fdb-827b-5cc3452024c0" /> |
+ 
 ### Práctica
-Detectar la base, NPN en mi caso, lo he podido comprobar gracias al uso del polímetro
+Detectar la base, NPN en mi caso, lo he podido comprobar gracias al uso del polímetro BC548BG9 E
+<img width="1200" height="1600" alt="9816" src="https://github.com/user-attachments/assets/c0290338-0be0-416f-80dd-70042cfd917c" />
 ### ¿Para qué sirve?
 Un transistor es un componente electrónico semiconductor que permite controlar el paso de la corriente eléctrica, es utilizado para amplificar señales eléctricas y actuar como interruptor electrónico.
 ### Aplicaciones de uso
@@ -242,6 +245,10 @@ Aquí adjunto un vídeo explicativo:
 <sup>Video propiedad Electrónica FP. Licencia estandar Youtube. Publicación Youtube.</sup>
 
 <img width="1200" height="1600" alt="1000089816" src="https://github.com/user-attachments/assets/c0290338-0be0-416f-80dd-70042cfd917c" />
+<img width="240" height="193" alt="descarga (2)" src="https://github.com/user-attachments/assets/bda1fd81-83be-4809-999c-acaf513ea2fa" />
+<img width="256" height="256" alt="descarga (2)" src="https://github.com/user-attachments/assets/6cc9d6bf-4814-4724-9169-2241d6f34654" />
+<img width="425" height="425" alt="descarga (3)" src="https://github.com/user-attachments/assets/a734d16f-625c-4fdb-827b-5cc3452024c0" />
+
 
 
 <br>
