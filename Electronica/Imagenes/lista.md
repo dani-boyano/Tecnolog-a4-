@@ -32,5 +32,8 @@
 <img width="3840" height="1920" alt="Potentiometer_symbol_Europe svg" src="https://github.com/user-attachments/assets/7d1d374e-8346-4567-a9e6-442b326101df" />
 <img width="484" height="299" alt="PTC-Resistor" src="https://github.com/user-attachments/assets/16365947-bd04-4fa1-93b1-ce7a387719dc" />
 <img width="500" height="394" alt="descarga (5)" src="https://github.com/user-attachments/assets/8cd1c907-1891-45ea-8285-568c5f4aea9c" />
+<img width="500" height="394" alt="descarga (5)" src="https://github.com/user-attachments/assets/ac92ec42-b93f-475b-b97f-2034b47f8e84" />
+<img width="425" height="420" alt="descarga (12)" src="https://github.com/user-attachments/assets/f71dd1b6-c6ed-4ba0-92be-5179789811c2" />
+
 
 
