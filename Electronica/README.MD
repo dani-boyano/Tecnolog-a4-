@@ -120,7 +120,9 @@ se acumulan en una placa creando así el polo negativo abandonando la otra placa
 
 ## 4. Diodos
 En este apartado se expondrá el uso, el funcionamiento e información referente a los diodos.
-
+| Imagen real | Símbolo eléctrico |
+|----------|----------|
+| <img width="448" height="362" alt="descarga (5)" src="https://github.com/user-attachments/assets/100b4994-ba39-40fa-b525-5c7eecc71b13" /> | <img width="250" height="198" alt="descarga (6)" src="https://github.com/user-attachments/assets/6b93d23d-8831-42a3-85bd-f10c1954b74e" /> |
 ### ¿Para qué sirve?
 Son componentes electrónicos que permiten el paso de la corriente eléctrica en un solo sentido y bloquea su paso en el sentido contrario, se utilizan principalmente para controlar y proteger los circuitos eléctricos.
 ### Aplicaciones de uso
