@@ -19,3 +19,4 @@
 
 <img width="448" height="362" alt="descarga (5)" src="https://github.com/user-attachments/assets/100b4994-ba39-40fa-b525-5c7eecc71b13" />
 <img width="250" height="198" alt="descarga (6)" src="https://github.com/user-attachments/assets/6b93d23d-8831-42a3-85bd-f10c1954b74e" />
+<img width="498" height="399" alt="descarga (4)" src="https://github.com/user-attachments/assets/114c6bca-acd9-4f18-bb44-a274b4461bfc" />
