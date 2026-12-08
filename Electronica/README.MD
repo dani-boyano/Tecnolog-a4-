@@ -93,8 +93,12 @@ Un estímulo externo, modifica la conductividad del material de forma reversible
 
 ## 3. Condensadores
 En este apartado se expondrá el uso, el funcionamiento e información referente a los condensadores.
+| Imagen real | Símbolo eléctrico |
+|----------|----------|
+| <img width="498" height="399" alt="descarga (7)" src="https://github.com/user-attachments/assets/eda16d6e-133c-4b0a-b27a-18697324142f" /> | <img width="214" height="215" alt="descarga (8)" src="https://github.com/user-attachments/assets/01f66a1a-7ef0-414b-ae42-187f942eb3af" /> |
 ### Práctica
 En este ejercicio apreciamos cómo el condensador guarda energía restante y cómo actúa en función de transformala a energía lumínica, también observamos que como consecuencia estos diodos se irán descargando en un tiempo determinado en función del voltaje requerido por su color.
+<img width="4096" height="3072" alt="unnamed" src="https://github.com/user-attachments/assets/e97e147e-fa52-49e8-aae8-dbc8b2bababd" />
 6.68s naranja
 8.24s azul
 (4 mediciones en las mismas condiciones, el tiempo mostrado es la media de las cuatro)
