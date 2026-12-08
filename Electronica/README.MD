@@ -138,9 +138,12 @@ se acumulan en una placa creando así el polo negativo abandonando la otra placa
 
 ## 4. Diodos
 En este apartado se expondrá el uso, el funcionamiento e información referente a los diodos.
+
 | Imagen real | Símbolo eléctrico |
-|----------|----------|
-| <img width="250" height="198" alt="descarga (6)" src="https://github.com/user-attachments/assets/6b93d23d-8831-42a3-85bd-f10c1954b74e" /> | <img width="498" height="399" alt="descarga (4)" src="https://github.com/user-attachments/assets/114c6bca-acd9-4f18-bb44-a274b4461bfc" /> |
+| :---: | :---: |
+| <img height="200" alt="Diodos rectificadores 1N4007" src="https://github.com/user-attachments/assets/6b93d23d-8831-42a3-85bd-f10c1954b74e" /> | <img height="200" alt="Símbolo eléctrico de diodo semiconductor" src="https://github.com/user-attachments/assets/114c6bca-acd9-4f18-bb44-a274b4461bfc" /> |
+| <sub>Foto: **Nevit Dilmen** ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1N4007_Diode_1480378_79_80_HDR_Enhancer_cr.jpg "File:1N4007 Diode en Wikimedia Commons"))<br>Licencia [CC BY-SA 3.0](https://creativecommons.org "Licencia CC BY-SA 3.0")</sub> | <sub>Diagrama: **FreeSVG** ([Archivo](https://freesvg.org/semiconductor-diode-schematic-symbol "Semiconductor Diode Schematic Symbol en FreeSVG"))<br>Dominio público (CC0)</sub> |
+
 ### ¿Para qué sirve?
 Son componentes electrónicos que permiten el paso de la corriente eléctrica en un solo sentido y bloquea su paso en el sentido contrario, se utilizan principalmente para controlar y proteger los circuitos eléctricos.
 ### Aplicaciones de uso
@@ -161,9 +164,11 @@ El diodo está formado por dos materiales semiconductores que forman una unión,
 
 ## 5. LED
 En este apartado se expondrá el uso, el funcionamiento e información referente a los LED.
+
 | Imagen real | Símbolo eléctrico |
-|----------|----------|
-| <img width="198" height="248" alt="descarga (3)" src="https://github.com/user-attachments/assets/04a1c57d-4dcc-4ea4-b286-e858843d1b80" /> | <img width="312" height="314" alt="descarga (4)" src="https://github.com/user-attachments/assets/51fa33b8-0553-4463-8bfe-8ad9f4bf368f" /> |
+| :---: | :---: |
+| <img height="200" alt="Diodos LED de 5 mm de distintos colores" src="https://github.com/user-attachments/assets/04a1c57d-4dcc-4ea4-b286-e858843d1b80" /> | <img height="200" alt="Símbolo eléctrico de diodo LED" src="https://github.com/user-attachments/assets/51fa33b8-0553-4463-8bfe-8ad9f4bf368f" /> |
+| <sub>Foto: **SparkFun Electronics** ([Wikimedia Commons](https://wikimedia.org))<br>Licencia [CC BY 2.0](https://creativecommons.org)</sub> | <sub>Diagrama: **Lothow** ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Symbol_LED_IEC60617-5_Symbol_Nr_05-03-02.svg))<br>Licencia [CC BY-SA 4.0](https://creativecommons.org)</sub> |
 ### Práctica
 **Debemos encontrar el valor de Voltaje óptimo para el funcionamiento correcto de un diodo Led de color naranja en mi caso**
 220 Ω multiplicado por 0.015A, sumado al voltaje del diodo naranja, 2.4. Eso es igual a 5.7V requeridos para el funcionamiento óptimo.
@@ -186,9 +191,10 @@ Está formado por dos materiales semiconductores, uno de tipo P y otro de tipo N
 
 ## 6. Transistores
 En este apartado se expondrá el uso, el funcionamiento e información referente a los transistores.
-| Imagen real | Símbolo eléctrico(PN) | Símbolo eléctrico(NPN) |
-|----------|----------|----------|
-| <img width="240" height="193" alt="descarga (2)" src="https://github.com/user-attachments/assets/bda1fd81-83be-4809-999c-acaf513ea2fa" /> | <img width="256" height="256" alt="descarga (2)" src="https://github.com/user-attachments/assets/6cc9d6bf-4814-4724-9169-2241d6f34654" /> |<img width="425" height="425" alt="descarga (3)" src="https://github.com/user-attachments/assets/a734d16f-625c-4fdb-827b-5cc3452024c0" /> |
+| Imagen real | Símbolo eléctrico (PNP) | Símbolo eléctrico (NPN) |
+| :---: | :---: | :---: |
+| <img height="180" alt="Transistor bipolar BJT encapsulado TO-92" src="https://github.com/user-attachments/assets/bda1fd81-83be-4809-999c-acaf513ea2fa" /> | <img height="180" alt="Símbolo eléctrico de transistor PNP" src="https://github.com/user-attachments/assets/6cc9d6bf-4814-4724-9169-2241d6f34654" /> | <img height="180" alt="Símbolo eléctrico de transistor NPN" src="https://github.com/user-attachments/assets/a734d16f-625c-4fdb-827b-5cc3452024c0" /> |
+| <sub>Foto: **SparkFun Electronics** ([Wikimedia Commons](https://wikimedia.org))<br>Licencia [CC BY 2.0](https://creativecommons.org)</sub> | <sub>Diagrama: **Wikimedia Commons** ([Archivo](https://wikimedia.org))<br>Dominio público</sub> | <sub>Diagrama: **Wikimedia Commons** ([Archivo](https://wikimedia.org))<br>Dominio público</sub> |
  
 ### Práctica
 Detectar la base, NPN en mi caso, lo he podido comprobar gracias al uso del polímetro BC548BG9 E
@@ -213,8 +219,10 @@ Está formado por tres capas de material semiconductor y tiene tres terminales, 
 ## 7. Relés
 En este apartado se expondrá el uso, el funcionamiento e información referente a los relés.
 | Imagen real | Símbolo eléctrico |
-|----------|----------|
-| <img width="432" height="343" alt="descarga (1)" src="https://github.com/user-attachments/assets/df431502-2e0b-41c3-93ec-7a3858f6ffbe" /> | <img width="300" height="424" alt="images (1)" src="https://github.com/user-attachments/assets/059b4f2d-2f15-4f31-85d5-eff3f363b447" /> |
+| :---: | :---: |
+| <img height="200" alt="Relé electromecánico de carcasa transparente" src="https://github.com/user-attachments/assets/df431502-2e0b-41c3-93ec-7a3858f6ffbe" /> | <img height="200" alt="Símbolo eléctrico de relé SPST-NO" src="https://github.com/user-attachments/assets/059b4f2d-2f15-4f31-85d5-eff3f363b447" /> |
+| <sub>Foto: **FDominec** ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electronic_component_relay.jpg "File:Electronic component relay.jpg en Wikimedia Commons"))<br>Licencia [CC BY-SA 3.0](https://creativecommons.org "Licencia CC BY-SA 3.0")</sub> | <sub>Diagrama: **Wikimedia Commons** ([Archivo](https://commons.wikimedia.org/wiki/File:SPST-NO_relay_symbol.svg "File:SPST-NO relay symbol.svg en Wikimedia Commons"))<br>Dominio público</sub> |
+
 
 ### Práctica
 En esta práctica se realizará un circuito con simuladores de Tinkercad en el cual en función de los valores que una fotorresistencia reciba, el sentido de un motor será uno o el contrario.
