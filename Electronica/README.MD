@@ -141,6 +141,9 @@ El diodo está formado por dos materiales semiconductores que forman una unión,
 
 ## 5. LED
 En este apartado se expondrá el uso, el funcionamiento e información referente a los LED.
+| Imagen real | Símbolo eléctrico |
+|----------|----------|
+| <img width="198" height="248" alt="descarga (3)" src="https://github.com/user-attachments/assets/04a1c57d-4dcc-4ea4-b286-e858843d1b80" /> | <img width="312" height="314" alt="descarga (4)" src="https://github.com/user-attachments/assets/51fa33b8-0553-4463-8bfe-8ad9f4bf368f" /> |
 ### Práctica
 **Debemos encontrar el valor de Voltaje óptimo para el funcionamiento correcto de un diodo Led de color naranja en mi caso**
 220 Ω multiplicado por 0.015A, sumado al voltaje del diodo naranja, 2.4. Eso es igual a 5.7V requeridos para el funcionamiento óptimo.
