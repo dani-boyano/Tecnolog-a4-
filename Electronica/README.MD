@@ -189,6 +189,24 @@ En este apartado se expondrá el uso, el funcionamiento e información referente
 ### Práctica
 En esta práctica se realizará un circuito con simuladores de Tinkercad en el cual en función de los valores que una fotorresistencia reciba, el sentido de un motor será uno o el contrario.
 
+
+details>
+  <summary><b>Lista de materiales</b></summary>
+
+| Nombre | Cantidad | Componente |
+| :--- | :---: | :--- |
+| R1 | 1 | Fotorresistencia |
+| Bat4 | 1 | 4 baterías, AA, no Pila de 1,5 V |
+| R2 | 1 | 10000 Ω Resistencia |
+| R3 | 1 | 1 kΩ Resistencia |
+| T1 | 1 | Transistor NPN (BJT) |
+| D1 | 1 | Diodo |
+| K1 | 1 | Relé DPDT |
+| BAT1 | 1 | Pila de 9 V |
+| M1 | 1 | Motor de CC |
+
+</details>
+
 ### ¿Para qué sirve?
 Es un dispositivo electromagnético que permite abrir o cerrar un circuito eléctrico, es utilizado para manejar circuitos de mayor potencias con una señal menor pricipalmente.
 ### Aplicaciones de uso
