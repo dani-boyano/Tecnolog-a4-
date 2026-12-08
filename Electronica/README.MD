@@ -8,11 +8,24 @@ En esta práctica se identificarán los valores en función a su colorimetría e
 En mi caso, me toco al azar un resistencia con los colores, rojo, rojo y marrón.
 Gracias a esta tabla, podemos identificar el valor en Omhios, en cuyo caso es de 220 Ω.
 
-<p align="center">
-<img width="167" height="206" alt="image" src="https://github.com/user-attachments/assets/de2b71fb-8d0b-4d98-a123-b07675d8a816" />
-</p>
-<sup>Imagen propiedad Antonio Muñoz Pancorbo. Reproducción parcial con fines de cita y análisis educativo. Publicación libro tecnología 4ºESO.</sup>
+<details>
+  <summary><b>Tabla de código de colores</b></summary>
 
+| Color | Números (1.ª cifra) | Números (2.ª cifra) | Multiplica |
+| :--- | :---: | :---: | :---: |
+| Oro | — | — | · 0,1 |
+| Negro | 0 | 0 | · 1 |
+| Marrón | 1 | 1 | · 10 |
+| Rojo | 2 | 2 | · 10² |
+| Naranja | 3 | 3 | · 10³ |
+| Amarillo | 4 | 4 | · 10⁴ |
+| Verde | 5 | 5 | · 10⁵ |
+| Azul | 6 | 6 | · 10⁶ |
+| Morado | 7 | 7 | · 10⁷ |
+| Gris | 8 | 8 | · 10⁸ |
+| Blanco | 9 | 9 | · 10⁹ |
+
+</details>
 
 ### ¿Para qué sirve?
 Estos dispositivos electrónicos nos permiten proteger diferentes aparatos de un voltaje agresivo para ellos, estas no nos permiten modificar manualmente su valor de resistencia, por lo tanto esta resistencia es siempre constante e igual.
@@ -129,8 +142,9 @@ Detectar la base, NPN en mi caso, lo he podido comprobar gracias al uso del pol�
 ### ¿Para qué sirve?
 Un transistor es un componente electrónico semiconductor que permite controlar el paso de la corriente eléctrica, es utilizado para amplificar señales eléctricas y actuar como interruptor electrónico.
 ### Aplicaciones de uso
-
+Estos se pueden usar para amplificar las señales sonoras, regular el uso de motores eléctricos, amplificar señales de radio y señales en general, etc
 ### Funcionamiento interno
+
 ### Variedades
 
 <br>
@@ -144,6 +158,13 @@ En esta práctica se realizará un circuito con simuladores de Tinkercad en el c
 ### Aplicaciones de uso
 ### Funcionamiento interno
 ### Variedades
+Aquí adjunto un vídeo explicativo:
+
+<p align="center">
+<img width="167" height="206" alt="image" src="https://github.com/user-attachments/assets/de2b71fb-8d0b-4d98-a123-b07675d8a816" />
+</p>
+<sup>Imagen propiedad Antonio Muñoz Pancorbo. Reproducción parcial con fines de cita y análisis educativo. Publicación libro tecnología 4ºESO.</sup>8
+
 <br>
 
 <footer>
