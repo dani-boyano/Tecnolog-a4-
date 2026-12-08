@@ -17,8 +17,10 @@ En este apartado se relatará el funcionamiento y prácticas de distintos compon
 ## 1. Resistencias fijas
 En este apartado se expondrá el uso, el funcionamiento e información referente a las resistencias fijas.
 | Imagen real | Símbolo eléctrico |
-|----------|----------|
-| <img width="497" height="400" alt="descarga (14)" src="https://github.com/user-attachments/assets/f9d13394-ea8a-4688-8824-f12e95a8c3c5" />| <img width="417" height="339" alt="descarga (15)" src="https://github.com/user-attachments/assets/18c5b2ab-0e26-44c6-9fab-5e103dcadc21" />|
+| :---: | :---: |
+| <img height="240" alt="Resistencias fijas de película metálica" src="https://github.com/user-attachments/assets/f9d13394-ea8a-4688-8824-f12e95a8c3c5" /> | <img height="240" alt="Símbolo eléctrico de resistencia" src="https://github.com/user-attachments/assets/18c5b2ab-0e26-44c6-9fab-5e103dcadc21" /> |
+| <sub>Foto: **Afrank99** ([Wikimedia Commons](https://wikimedia.org))<br>Licencia [CC BY-SA 2.5](https://creativecommons.org)</sub> | <sub>Diagrama: **Kbolino / Jjbeard** ([Wikimedia Commons](https://wikimedia.org))<br>Dominio público</sub> |
+
 ### Práctica
 En esta práctica se identificarán los valores en función a su colorimetría exterior.
 En mi caso, me toco al azar un resistencia con los colores, rojo, rojo y marrón.
@@ -62,10 +64,12 @@ En su interior se encuentran materiales semiconductores por los cuales los elect
 <br>
 
 ## 2. Resistencias variables
-En este apartado se expondrá el uso, el funcionamiento e información referente a las resistencias variables. 
-| Imagen potenciómetro | Símbolo eléctrico | Imagen NTV y PTC | Símbolo eléctrico | Imagen LDR | Símbolo eléctrico |
-|----------|----------|----------|----------|----------|----------|
-| <img width="425" height="420" alt="descarga (12)" src="https://github.com/user-attachments/assets/f71dd1b6-c6ed-4ba0-92be-5179789811c2" /> | <img width="400" height="400" alt="descarga (13)" src="https://github.com/user-attachments/assets/126106e2-dc99-4bef-841a-317f5a24cfe9" /> |<img width="478" height="383" alt="descarga (10)" src="https://github.com/user-attachments/assets/39b9596f-60b1-48a6-96e2-0f101c773f21" /> |<img width="484" height="299" alt="PTC-Resistor" src="https://github.com/user-attachments/assets/16365947-bd04-4fa1-93b1-ce7a387719dc" /> |<img width="498" height="399" alt="descarga (11)" src="https://github.com/user-attachments/assets/2f3a4102-57bc-4db0-80e1-93453ee2f0bc" /> | <img width="500" height="394" alt="descarga (5)" src="https://github.com/user-attachments/assets/8cd1c907-1891-45ea-8285-568c5f4aea9c" /> |
+En este apartado se expondrá el uso, el funcionamiento e información referente a las resistencias variables.
+
+| Imagen potenciómetro | Símbolo eléctrico | Imagen NTC y PTC | Símbolo eléctrico | Imagen LDR | Símbolo eléctrico |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| <img height="160" alt="Potenciómetro rotativo" src="https://github.com/user-attachments/assets/f71dd1b6-c6ed-4ba0-92be-5179789811c2" /> | <img height="160" alt="Símbolo eléctrico de potenciómetro" src="https://github.com/user-attachments/assets/126106e2-dc99-4bef-841a-317f5a24cfe9" /> | <img height="160" alt="Termistor NTC" src="https://github.com/user-attachments/assets/39b9596f-60b1-48a6-96e2-0f101c773f21" /> | <img height="160" alt="Símbolo eléctrico de termistor PTC" src="https://github.com/user-attachments/assets/16365947-bd04-4fa1-93b1-ce7a387719dc" /> | <img height="160" alt="Fotorresistencia LDR" src="https://github.com/user-attachments/assets/2f3a4102-57bc-4db0-80e1-93453ee2f0bc" /> | <img height="160" alt="Símbolo eléctrico de fotorresistencia LDR" src="https://github.com/user-attachments/assets/8cd1c907-1891-45ea-8285-568c5f4aea9c" /> |
+| <sub>Foto: **Evan-Amos** ([Wikimedia Commons](https://wikimedia.org))<br>Dominio público (CC0)</sub> | <sub>Diagrama: **Wikimedia Commons** ([Archivo](https://wikimedia.org))<br>Licencia [CC BY-SA](https://creativecommons.org)</sub> | <sub>Foto: **Amirhossein Jafari** ([Wikimedia Commons](https://wikimedia.org))<br>Licencia [CC BY-SA 4.0](https://creativecommons.org)</sub> | <sub>Diagrama: **Dorfjung** ([Wikimedia Commons](https://wikimedia.org))<br>Dominio público</sub> | <sub>Foto: **o0ryu0o** ([Wikimedia Commons](https://wikimedia.org))<br>Dominio público</sub> | <sub>Diagrama: **Wikimedia Commons** ([Archivo](https://wikimedia.org))<br>Dominio público</sub> |
 
 ### Práctica
 En esta práctica se midieron los diferentes valores en distinto estados con dos tipos de resistencias variables.
@@ -100,9 +104,12 @@ Un estímulo externo, modifica la conductividad del material de forma reversible
 
 ## 3. Condensadores
 En este apartado se expondrá el uso, el funcionamiento e información referente a los condensadores.
+
 | Imagen real | Símbolo eléctrico |
-|----------|----------|
-| <img width="498" height="399" alt="descarga (7)" src="https://github.com/user-attachments/assets/eda16d6e-133c-4b0a-b27a-18697324142f" /> | <img width="214" height="215" alt="descarga (8)" src="https://github.com/user-attachments/assets/01f66a1a-7ef0-414b-ae42-187f942eb3af" /> |
+| :---: | :---: |
+| <img height="200" alt="Condensadores electrolíticos" src="https://github.com/user-attachments/assets/eda16d6e-133c-4b0a-b27a-18697324142f" /> | <img height="200" alt="Símbolo eléctrico de condensador" src="https://github.com/user-attachments/assets/01f66a1a-7ef0-414b-ae42-187f942eb3af" /> |
+| <sub>Foto: **Evan-Amos** ([Wikimedia Commons](https://wikimedia.org))<br>Dominio público (CC0)</sub> | <sub>Diagrama: **jjbeard** ([Wikimedia Commons](https://wikimedia.org))<br>Dominio público</sub> |
+
 ### Práctica
 En este ejercicio apreciamos cómo el condensador guarda energía restante y cómo actúa en función de transformala a energía lumínica, también observamos que como consecuencia estos diodos se irán descargando en un tiempo determinado en función del voltaje requerido por su color.
 <img width="4096" height="3072" alt="unnamed" src="https://github.com/user-attachments/assets/e97e147e-fa52-49e8-aae8-dbc8b2bababd" />
