@@ -1,5 +1,5 @@
 # Electrónica básica
-En este apartado se relatará el funcionamiento y prácticas de distintos componentes electrónicos básicos, así como información referente a ellos.
+En este apartado se relatará el funcionamiento y prácticas de distintos componentes electrónicos anlógicos básicos, así como información referente a ellos.
 
 ## Resistencias fijas
 En este apartado se expondrá el uso, el funcionamiento e información referente a las resistencias fijas.
@@ -76,8 +76,7 @@ Electrolíticos, cerámicos, de película plástica, variables, etc
 ## Diodos
 En este apartado se expondrá el uso, el funcionamiento e información referente a los diodos.
 ### Práctica
-**Debemos encontrar el valor de Voltaje óptimo para el funcionamiento correcto de un diodo Led de color naranja en mi caso**
-220 Ω multiplicado por 0.015A, sumado al voltaje del diodo naranja, 2.4. Eso es igual a 5.7V requerido para el funcionamiento óptimo.
+
 ### ¿Para qué sirve?
 Son componentes electrónicos que permiten el paso de la corriente eléctrica en un solo sentido y bloquea su paso en el sentido contrario, se utilizan principalmente para controlar y proteger los circuitos eléctricos.
 ### Aplicaciones de uso
@@ -99,11 +98,22 @@ El diodo está formado por dos materiales semiconductores que forman una unión,
 ## LED
 En este apartado se expondrá el uso, el funcionamiento e información referente a los LED.
 ### Práctica
-En esta práctica se realizará un circuito con simuladores de Tinkercad en el cual en función de los valores que una fotorresistencia reciba, el sentido de un motor será uno o el contrario.
+**Debemos encontrar el valor de Voltaje óptimo para el funcionamiento correcto de un diodo Led de color naranja en mi caso**
+220 Ω multiplicado por 0.015A, sumado al voltaje del diodo naranja, 2.4. Eso es igual a 5.7V requeridos para el funcionamiento óptimo.
 ### ¿Para qué sirve?
+Es un componente electrónico que transforma la energía eléctrica en luz cuando la corriente pasa a través de él, principalmente sirve para iluminar, señaliizar e indicar el funcionamiento de dispositivos electrónicos.
 ### Aplicaciones de uso
+Estos dispositivos se pueden usar para iluminar, ya sea en bombillas, en lámparas o en tiras, para señalar e indicar, como es el caso de los semáforos o los faros de los coches o también para crear los paneles digitales que vemos todos los días.
 ### Funcionamiento interno
+
 ### Variedades
+| Tipo de LED | Función |
+|---|---|
+| **LED convencional** | Emite luz de un solo color y se utiliza como indicador luminoso. |
+| **LED RGB** | Combina los colores rojo, verde y azul para producir diferentes colores. |
+| **LED infrarrojo** | Emite luz infrarroja y se utiliza en mandos a distancia. |
+| **LED de alta potencia** | Produce una iluminación intensa y se utiliza en lámparas y focos. |
+| **LED SMD** | Es pequeño y se monta directamente sobre la superficie de las placas electrónicas. |
 
 <br>
 
@@ -124,6 +134,7 @@ Amplifica la corriente
 En este apartado se expondrá el uso, el funcionamiento e información referente a los relés.
 ### Práctica
 En esta práctica se realizará un circuito con simuladores de Tinkercad en el cual en función de los valores que una fotorresistencia reciba, el sentido de un motor será uno o el contrario.
+
 ### ¿Para qué sirve?
 ### Aplicaciones de uso
 ### Funcionamiento interno
