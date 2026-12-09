@@ -112,9 +112,11 @@ En este apartado se expondrá el uso, el funcionamiento e información referente
 
 ### Práctica
 En este ejercicio apreciamos cómo el condensador guarda energía restante y cómo actúa en función de transformala a energía lumínica, también observamos que como consecuencia estos diodos se irán descargando en un tiempo determinado en función del voltaje requerido por su color.
-<img width="150" height="150" alt="unnamed" src="https://github.com/user-attachments/assets/e97e147e-fa52-49e8-aae8-dbc8b2bababd" />
+
+<img width="300" height="300" alt="unnamed" src="https://github.com/user-attachments/assets/e97e147e-fa52-49e8-aae8-dbc8b2bababd" />
 
 <sub>Imagen propiedad Lorenzo Latorre. Dominio público. Montaje propio.</sub>
+
 6.68s naranja
 8.24s azul
 (4 mediciones en las mismas condiciones, el tiempo mostrado es la media de las cuatro)
