@@ -289,5 +289,11 @@ Aquí adjunto un vídeo explicativo:
 
 <br>
 
+<div align="right">
+  <img src="https://shields.io" alt="Última actualización" />
+</div>
+
+
+
 <footer>
     <p>© 2026 · Daniel Boyano Lomas · GitHub Pages</p>
