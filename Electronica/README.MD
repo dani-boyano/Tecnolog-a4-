@@ -236,7 +236,7 @@ En este apartado se expondrá el uso, el funcionamiento e información referente
 
 
 ### Práctica
-En esta práctica se realizará un circuito con simuladores de Tinkercad en el cual en función de los valores que una fotorresistencia reciba, el sentido de un motor será uno o el contrario.
+En esta práctica se realizará un circuito con simuladores de Tinkercad en el cual en función de los valores que una fotorresistencia reciba, el sentido de giro de un motor será uno o el contrario.
 
 <img width="998" height="390" alt="Captura de pantalla 2026-12-08 193955" src="https://github.com/user-attachments/assets/d84ef718-6752-4695-9a26-2ddcf2e3ea51" />
 <sup>Imagen propiedad Daniel Boyano Lomas. Licencia estandar proyecto privado Tinkercad. Edición propia en Tinkercad.</sup>
