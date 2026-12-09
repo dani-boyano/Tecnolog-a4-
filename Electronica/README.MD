@@ -113,13 +113,16 @@ En este apartado se expondrá el uso, el funcionamiento e información referente
 ### Práctica
 En este ejercicio apreciamos cómo el condensador guarda energía restante y cómo actúa en función de transformala a energía lumínica, también observamos que como consecuencia estos diodos se irán descargando en un tiempo determinado en función del voltaje requerido por su color.
 
-<img width="300" height="300" alt="unnamed" src="https://github.com/user-attachments/assets/e97e147e-fa52-49e8-aae8-dbc8b2bababd" />
+| Imagen monatge | Vídeo práctica |
+| :---: | :---: |
+| <img width="300" height="300" alt="unnamed" src="https://github.com/user-attachments/assets/e97e147e-fa52-49e8-aae8-dbc8b2bababd" /> | [![](https://i.ytimg.com/vi/eGU1wZGPmeg/default.jpg(https://wikimedia.org))<br>Dominio público</sub> |
+| <sub>Imagen propiedad Lorenzo Latorre. Dominio público. Montaje propio.</sub> | <sub>Video propiedad Lorenzo Latorre. Dominio público. Montaje propio.</sub> |
 
-<sub>Imagen propiedad Lorenzo Latorre. Dominio público. Montaje propio.</sub>
-
+**Resultados;**
+Tiempos de descarga:
 6.68s naranja
 8.24s azul
-(4 mediciones en las mismas condiciones, el tiempo mostrado es la media de las cuatro)
+_(4 mediciones en las mismas condiciones, el tiempo mostrado es la media de las cuatro)_
 ### ¿Para qué sirve?
 Estos almacenan energía eléctrica de manera temporal para liberarla a continuación, también estabilizan los voltajes y permiten bloquear la corriente continua, permitiendo a la alterna circular.
 ### Aplicaciones de uso
