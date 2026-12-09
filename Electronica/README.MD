@@ -1,3 +1,7 @@
+**Explicación del circuito:**
+
+En este montaje podemos ver las conexiones para el funcionamiento de un motor dependiendo del grado de luminosidad que una LDR detecte. Este circuito se inicia con una alimentación de 4 pilas de 1.5V cada una, º
+
 # Electrónica básica
 En este apartado se relatará el funcionamiento y prácticas de distintos componentes electrónicos anlógicos básicos, así como información y contenido audio visual referente a ellos.
 
