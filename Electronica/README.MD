@@ -115,7 +115,7 @@ En este ejercicio apreciamos cómo el condensador guarda energía restante y có
 
 | Imagen monatge | Vídeo práctica |
 | :---: | :---: |
-| <img width="300" height="300" alt="unnamed" src="https://github.com/user-attachments/assets/e97e147e-fa52-49e8-aae8-dbc8b2bababd" /> | [![](https://i.ytimg.com/vi/eGU1wZGPmeg/default.jpg(https://wikimedia.org))<br>Dominio público</sub> |
+| <img width="300" height="300" alt="unnamed" src="https://github.com/user-attachments/assets/e97e147e-fa52-49e8-aae8-dbc8b2bababd" /> | [![](<img width="320" height="180" alt="mqdefault" src="https://github.com/user-attachments/assets/93e30e7c-0ac1-4c94-a50f-13fbf36f01d8" />(https://wikimedia.org))<br>Dominio público</sub> |
 | <sub>Imagen propiedad Lorenzo Latorre. Dominio público. Montaje propio.</sub> | <sub>Video propiedad Lorenzo Latorre. Dominio público. Montaje propio.</sub> |
 
 **Resultados;**
