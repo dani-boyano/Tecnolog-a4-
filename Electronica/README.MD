@@ -290,8 +290,9 @@ Aquí adjunto un vídeo explicativo:
 <br>
 
 <div align="right">
-  <img src="https://shields.io" alt="Última actualización" />
+  <sub><!-- START_DATE -->🕒 <i>Última actualización: 09/12/2026 - 01:40</i><!-- END_DATE --></sub>
 </div>
+
 
 
 
