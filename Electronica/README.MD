@@ -1,7 +1,3 @@
-**Explicación del circuito:**
-
-En este montaje podemos ver las conexiones para el funcionamiento de un motor dependiendo del grado de luminosidad que una LDR detecte. Este circuito se inicia con una alimentación de 4 pilas de 1.5V cada una, º
-
 # Electrónica básica
 En este apartado se relatará el funcionamiento y prácticas de distintos componentes electrónicos anlógicos básicos, así como información y contenido audio visual referente a ellos.
 
@@ -246,8 +242,8 @@ En esta práctica se realizará un circuito con simuladores de Tinkercad en el c
 <sup>Imagen propiedad Daniel Boyano Lomas. Licencia CC BY-NC-SA 4.0 proyecto privado Tinkercad. Edición propia en Tinkercad.</sup>
 
 **Explicación del circuito:**
-En este montaje podemos ver las conexiones para el funcionamiento de un motor, este girara 
 
+En este montaje podemos ver las conexiones para el funcionamiento de un motor dependiendo del grado de luminosidad que una LDR detecte. Este circuito se inicia con una alimentación de 4 pilas de 1.5V cada una, º
 
 <details>
   <summary><b>Diagrama de flujo</b></summary>
@@ -298,7 +294,7 @@ Aquí adjunto un vídeo explicativo:
 <br>
 
 <div align="right">
-  <sub><!-- START_DATE -->🕒 <i>Última actualización: 09/12/2026 - 01:40</i><!-- END_DATE --></sub>
+  <sub><!-- START_DATE -->🕒 <i>Última actualización: 09/12/2026 - 17:14</i><!-- END_DATE --></sub>
 </div>
 
 
