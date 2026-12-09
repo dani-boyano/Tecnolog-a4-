@@ -112,7 +112,9 @@ En este apartado se expondrá el uso, el funcionamiento e información referente
 
 ### Práctica
 En este ejercicio apreciamos cómo el condensador guarda energía restante y cómo actúa en función de transformala a energía lumínica, también observamos que como consecuencia estos diodos se irán descargando en un tiempo determinado en función del voltaje requerido por su color.
-<img width="4096" height="3072" alt="unnamed" src="https://github.com/user-attachments/assets/e97e147e-fa52-49e8-aae8-dbc8b2bababd" />
+<img width="150" height="150" alt="unnamed" src="https://github.com/user-attachments/assets/e97e147e-fa52-49e8-aae8-dbc8b2bababd" />
+
+<sub>Imagen propiedad Lorenzo Latorre. Dominio público. Montaje propio.</sub>
 6.68s naranja
 8.24s azul
 (4 mediciones en las mismas condiciones, el tiempo mostrado es la media de las cuatro)
@@ -238,6 +240,7 @@ En esta práctica se realizará un circuito con simuladores de Tinkercad en el c
   <summary><b>Diagrama de flujo</b></summary>
 
 <img width="880" height="1685" alt="Sin título" src="https://github.com/user-attachments/assets/b3a2693d-5072-4f0f-a0e1-fff0f7527a9e" />
+
 <sup>Imagen propiedad Daniel Boyano Lomas. Licencia estandar proyecto privado Lucichart. Edición propia en Lucichart.</sup>
 </details>
 
