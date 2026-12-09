@@ -113,17 +113,10 @@ En este apartado se expondrá el uso, el funcionamiento e información referente
 ### Práctica
 En este ejercicio apreciamos cómo el condensador guarda energía restante y cómo actúa en función de transformala a energía lumínica, también observamos que como consecuencia estos diodos se irán descargando en un tiempo determinado en función del voltaje requerido por su color.
 
-| Imagen monatge | Vídeo práctica |
-| :---: | :---: |
-| <img width="300" height="300" alt="unnamed" src="https://github.com/user-attachments/assets/e97e147e-fa52-49e8-aae8-dbc8b2bababd" /> | [![](<img width="320" height="180" alt="mqdefault" src="https://github.com/user-attachments/assets/93e30e7c-0ac1-4c94-a50f-13fbf36f01d8" />(https://wikimedia.org))<br>Dominio público</sub> |
-| <sub>Imagen propiedad Lorenzo Latorre. Dominio público. Montaje propio.</sub> | <sub>Video propiedad Lorenzo Latorre. Dominio público. Montaje propio.</sub> |
-
-
 | Imagen montaje | Vídeo práctica |
 | :---: | :---: |
-| <img height="180" alt="Montaje práctico en protoboard" src="https://github.com/user-attachments/assets/e97e147e-fa52-49e8-aae8-dbc8b2bababd" /> | <a href="ENLACE_DE_TU_VIDEO_YOUTUBE" target="_blank"><img height="180" alt="Ver vídeo de la práctica en YouTube" src="https://github.com/user-attachments/assets/93e30e7c-0ac1-4c94-a50f-13fbf36f01d8" /></a> |
+| <img height="180" alt="Montaje práctico en protoboard" src="https://github.com/user-attachments/assets/e97e147e-fa52-49e8-aae8-dbc8b2bababd" /> | <a href="https://youtu.be/Yus0Y2mmQgc" target="_blank"><img height="180" alt="Ver vídeo de la práctica en YouTube" src="https://github.com/user-attachments/assets/93e30e7c-0ac1-4c94-a50f-13fbf36f01d8" /></a> |
 | <sub>Foto: **Lorenzo Latorre**<br>Dominio público (Montaje propio)</sub> | <sub>Vídeo: **Lorenzo Latorre** ([Ver en YouTube](ENLACE_DE_TU_VIDEO_YOUTUBE))<br>Dominio público (Montaje propio)</sub> |
-
 
 **Resultados;**
 Tiempos de descarga:
